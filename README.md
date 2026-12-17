@@ -27,9 +27,9 @@ Infinite canvas for handwriting and sketches on Android tablets and the web. Cus
 <a href="https://danyskaaa.github.io/ScribeDeck/">Live demo</a> · <a href="https://github.com/danyskaaa/ScribeDeck">Code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://danyskaaa.github.io/MurmurDrop/"><img src="https://raw.githubusercontent.com/danyskaaa/MurmurDrop/main/docs/assets/hero-showcase.svg" alt="MurmurDrop" /></a>
+<a href="https://danyskaaa.github.io/MurmurDrop/"><img src="https://raw.githubusercontent.com/danyskaaa/MurmurDrop/main/docs/assets/hero.jpg" alt="MurmurDrop" /></a>
 <h3><a href="https://github.com/danyskaaa/MurmurDrop">MurmurDrop</a></h3>
-Voice typing for any Android app. Whisper speech to text with AI cleanup, in a floating bubble.<br/>
+Voice typing for any Android app. Whisper speech to text with AI cleanup, in a floating drop of water you can drag and throw.<br/>
 <a href="https://danyskaaa.github.io/MurmurDrop/">Live demo</a> · <a href="https://github.com/danyskaaa/MurmurDrop">Code</a>
 </td>
 </tr>
